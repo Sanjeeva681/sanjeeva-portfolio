@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sanjeeva Reddy Challa — Computer Science student, full-stack developer and ML enthusiast." />
+  <title>Sanjeeva Reddy Challa | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">SR<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
+        <p class="intro-line">Hello, I'm</p>
+        <h1>Sanjeeva Reddy<br><span>Challa.</span></h1>
+        <h2>Computer Science Student <span class="muted">·</span> Developer <span class="muted">·</span> ML Enthusiast</h2>
+        <p class="hero-description">I enjoy building useful applications, exploring machine learning, and turning ideas into clean, practical digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-secondary" href="mailto:reddysanjeeva681@gmail.com">Contact me <span>↗</span></a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/Sanjeeva681" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/sanjeevareddy-challa-b1961944b/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:reddysanjeeva681@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="assets/profile.jpg" alt="Portrait of Sanjeeva Reddy Challa" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';" />
+          <div class="photo-fallback"><span>SR</span><small>Add your photo<br>to assets/profile.jpg</small></div>
+          <div class="photo-caption"><span class="caption-dot"></span> Building & learning every day</div>
+        </div>
+        <div class="floating-card"><span class="floating-icon">⌘</span><div><strong>Curious by nature</strong><small>Focused on continuous growth</small></div></div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="section-kicker">01 / ABOUT</p><h2>A little about <span>me.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I’m a Computer Science student who likes creating things with code — from full-stack applications to machine-learning experiments.</p>
+        <div class="about-detail">
+          <p>My interests include software development, web technologies, data and machine learning. I enjoy learning by building projects, solving programming problems, and improving the details that make an application useful and easy to use.</p>
+          <p>Outside coding, I enjoy cricket and movies. I’m currently strengthening my development and problem-solving skills as I prepare for the next step in my career.</p>
+          <div class="mini-facts"><div><strong>2027</strong><span>Expected graduation</span></div><div><strong>4+</strong><span>Hands-on projects</span></div><div><strong>Always</strong><span>Learning mindset</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="section-kicker">02 / TOOLKIT</p><h2>Skills I work <span>with.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌨</div><h3>Programming</h3><div class="tags"><span>C++</span><span>Python</span><span>Golang</span><span>SQL</span></div></article>
+        <article class="skill-card"><div class="skill-icon">◇</div><h3>Web Development</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Backend & Data</h3><div class="tags"><span>Go Fiber</span><span>GORM</span><span>PostgreSQL</span><span>REST APIs</span></div></article>
+        <article class="skill-card"><div class="skill-icon">✳</div><h3>Exploring</h3><div class="tags"><span>Machine Learning</span><span>Data Analysis</span><span>AI Applications</span></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading projects-heading"><div><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects I've <span>built.</span></h2></div><p class="heading-note">A selection of projects where I learn by building and solving practical problems.</p></div>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-top"><span class="project-number">01</span><span class="project-type">FULL-STACK WEB APP</span></div>
+          <div class="project-art mart-art"><div class="art-window"><div class="art-dots">● ● ●</div><div class="mart-title">GO<span>-</span>MART</div><div class="mart-sub">Fresh essentials, made simple.</div><div class="produce-row"><b>🥑</b><b>🥕</b><b>🍓</b><b>🥬</b></div></div></div>
+          <div class="project-info"><h3>GO-MART</h3><p>A grocery shopping platform concept with product browsing, cart, checkout, coupons, order management and an integrated product-help chatbot.</p><div class="tags"><span>Go</span><span>Fiber</span><span>React</span><span>PostgreSQL</span></div><a class="text-link" href="https://github.com/Sanjeeva681/gomart-fullstack" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02</span><span class="project-type">MACHINE LEARNING</span></div>
+          <div class="project-art cooking-art"><div class="onion">◉</div><div class="stage-label">COOKING STAGE<br><strong>Golden Brown</strong></div><div class="stage-track"><i></i><i></i><i class="active"></i><i></i></div></div>
+          <div class="project-info"><h3>AI Cooking Assistant</h3><p>An image-based cooking-stage recognition project focused on classifying onion as raw, soft, golden-brown or burnt.</p><div class="tags"><span>Python</span><span>Computer Vision</span><span>ML</span></div><span class="text-link text-muted">Project in development</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">03</span><span class="project-type">DATA ANALYSIS</span></div>
+          <div class="project-art analytics-art"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-label">STUDENT PERFORMANCE</div></div>
+          <div class="project-info"><h3>Student Performance Analyzer</h3><p>A data analysis project exploring how study hours, attendance and assignment scores relate to student performance.</p><div class="tags"><span>Python</span><span>Statistics</span><span>Streamlit</span></div><span class="text-link text-muted">Project in development</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">04</span><span class="project-type">PYTHON / AI</span></div>
+          <div class="project-art chatbot-art"><div class="chat-bubble">Hi! How can I help?</div><div class="chat-bubble reply">Ask me anything…</div><div class="bot-orb">✳</div></div>
+          <div class="project-info"><h3>AI Chatbot</h3><p>A Python chatbot with a desktop interface, conversation history and a language-model-powered response flow.</p><div class="tags"><span>Python</span><span>Transformers</span><span>Tkinter</span></div><span class="text-link text-muted">Project in development</span></div>
+        </article>
+      </div>
+      <p class="project-footnote">Some projects are still being improved. Project links and live demos can be added as they are published.</p>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="section-kicker">04 / EDUCATION</p><h2>My learning <span>journey.</span></h2></div>
+      <div class="education-card"><div class="edu-mark">B</div><div><p class="edu-date">CURRENT · EXPECTED 2027</p><h3>B.Sc. Computer Science</h3><p class="edu-school">BITS Pilani</p><p class="edu-note">Studying computer science with a focus on programming, software development and applied technology.</p></div><span class="edu-status">In progress</span></div>
+      <p class="education-note">Also studying at NxtWave Institute of Advanced Technologies.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner"><p class="section-kicker">05 / GET IN TOUCH</p><h2>Have an idea?<br><span>Let's build it.</span></h2><p>I'm open to connecting, learning about opportunities and discussing interesting projects.</p><a class="button button-primary" href="mailto:reddysanjeeva681@gmail.com">Say hello <span>↗</span></a>
+        <div class="contact-details"><a href="mailto:reddysanjeeva681@gmail.com">reddysanjeeva681@gmail.com</a><a href="https://linkedin.com/in/sanjeevareddy-challa-b1961944b/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Sanjeeva681" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container"><a class="logo" href="#home">SR<span>.</span></a><p>Designed & built by Sanjeeva Reddy Challa</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
